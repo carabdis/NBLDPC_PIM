@@ -63,3 +63,8 @@ If you find our work or code useful in your research, please consider citing our
 }
 ```
 
+## License
+
+This project is released under the [MIT License](./LICENSE).
+
+If you use this code in your research, please consider citing our paper as described in the [Citation](#citation) section.
